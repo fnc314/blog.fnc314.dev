@@ -1,12 +1,14 @@
 allowBuilds:
   esbuild: false
+catalog:
+  mermaid: 12.4.0
 catalogMode: "strict"
 catalogs:
   dependencies:
     vue: 3.5.46
   devDependencies:
     node: runtime:26.13.1
-    vite: 8.3.8
+    vite: 8.4.0
     vite-plugin-cem: 0.8.5
     vite-plugin-cp: 8.0.2
     vite-plugin-dts: 5.1.2

@@ -9,6 +9,7 @@
   },
   "description": "VitePress-powered blog site",
   "devDependencies": {
+    "mermaid": "catalog:",
     "typescript": "catalog:typescript",
     "typescript7": "catalog:typescript",
     "vite": "catalog:devDependencies",
