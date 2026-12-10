@@ -1,11 +1,11 @@
 [tools]
-  firebase = "15.37.0"
-  node = "26.14.0"
+  firebase = "15.38.1"
+  node = "26.15.0"
   npm = "12.2.3"
-  "npm:vite" = "8.4.0"
+  "npm:vite" = "8.4.2"
   "npm:vitepress" = "1.6.4"
-  pnpm = "12.25.1"
-  usage = { version = "7.4.1", workflow = "publish-cli.yml" }
+  pnpm = "12.28.0"
+  usage = { version = "7.6.0", workflow = "publish-cli.yml" }
 
 [deps]
   pnpm = { auto = true }
