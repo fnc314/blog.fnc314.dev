@@ -1,8 +1,8 @@
 [tools]
-  firebase = "15.39.0"
+  firebase = "15.40.0"
   node = "26.15.0"
   npm = "12.2.3"
-  "npm:vite" = "8.4.2"
+  "npm:vite" = "8.4.3"
   "npm:vitepress" = "1.6.4"
   pnpm = "12.29.0"
   usage = { version = "7.6.0", workflow = "publish-cli.yml" }
