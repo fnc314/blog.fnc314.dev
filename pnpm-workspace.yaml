@@ -1,14 +1,14 @@
 allowBuilds:
   esbuild: false
 catalog:
-  mermaid: 12.4.1
+  mermaid: 13.0.0
 catalogMode: "strict"
 catalogs:
   dependencies:
-    vue: 3.5.47
+    vue: 3.5.48
   devDependencies:
-    node: runtime:26.15.0
-    vite: 8.4.3
+    node: runtime:26.15.1
+    vite: 8.4.4
     vite-plugin-cem: 0.8.5
     vite-plugin-cp: 8.0.2
     vite-plugin-dts: 5.1.2
@@ -20,14 +20,12 @@ catalogs:
     vitepress: 1.6.4
   typescript:
     typescript: "npm:@typescript/typescript6@6.0.2"
-    typescript7: "npm:typescript@7.0.2"
+    typescript7: npm:typescript@7.1.2
 color: "always"
 configDependencies:
   "@pnpm/plugin-types-fixer": 0.1.0
 dedupeDirectDeps: true
 dedupeInjectedDeps: true
-dedupePeerDependents: true
-dedupePeers: true
 engineStrict: false
 extendNodePath: true
 gitChecks: true
@@ -35,12 +33,13 @@ hoist: true
 hoistWorkspacePackages: true
 includeWorkspaceRoot: true
 linkWorkspacePackages: "deep"
-lockfile: true
+lockfile:
+  format: v13
 loglevel: "debug"
 minimumReleaseAgeExclude:
   - vite@6.4.3
   - nanoid@3.3.18
-nodeVersion: "26.15.0"
+nodeVersion: "26.15.1"
 overrides:
   nanoid@<3.3.18: ^3.3.18
   vite@<=6.4.2: ^6.4.3
