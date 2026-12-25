@@ -201,7 +201,7 @@ snapshots:
 				"vue": "3.5.48",
 			},
 			"devDependencies": {
-				"vite": "8.4.4",
+				"vite": "8.4.5",
 				"vitepress": "1.6.4",
 			},
 			"typescript": {
@@ -455,8 +455,8 @@ snapshots:
 			"engines": {"node": ">=6.9.0"},
 		},
 
-		"@babel/parser@7.29.20": {
-			"integrity": "sha512-hp/uLQa2Si2A8J2gOh0q6rWHuJq3krhqPS9NiTUKj4VNZrnvNd+Dicy+Ot0uJTVKc63XLZnny0Rg9KdUZLvHKQ==",
+		"@babel/parser@7.29.21": {
+			"integrity": "sha512-PBD4t1z/yythmTKxpfqMBzoILri96GfWiGk/oB9N6D9dRdX+8MRgv7SWuS2JKGMgqzPv8OmCRjQndxa0y9km7Q==",
 			"engines": {"node": ">=6.0.0"},
 			"hasBin": true,
 			"dependencies": {
@@ -1968,7 +1968,7 @@ snapshots:
 		"@vue/compiler-core@3.5.48": {
 			"integrity": "sha512-CmXQCSb3UJMwFzkKU1fHj6q/Ab36BsNwfSmeHF1L1DRNVGwkzOhVoIFtNb3oro0E24OoZWKp2mAe/LYi3wPFjg==",
 			"dependencies": {
-				"@babel/parser": "7.29.20",
+				"@babel/parser": "7.29.21",
 				"@vue/shared": "3.5.48",
 				"entities": "7.0.1",
 				"estree-walker": "2.0.2",
@@ -1987,7 +1987,7 @@ snapshots:
 		"@vue/compiler-sfc@3.5.48": {
 			"integrity": "sha512-rrjRGfB2DJ46s65ZY7dXjsxaG44inSUEemPYp06WibTFQib8+7lm/eRWuvg5eOT/8+xK/24CFKHg3nihJLvxFQ==",
 			"dependencies": {
-				"@babel/parser": "7.29.20",
+				"@babel/parser": "7.29.21",
 				"@vue/compiler-core": "3.5.48",
 				"@vue/compiler-dom": "3.5.48",
 				"@vue/compiler-ssr": "3.5.48",
@@ -2955,8 +2955,8 @@ snapshots:
 			},
 		},
 
-		"vite@8.4.4": {
-			"integrity": "sha512-UTXAyqEBRcwJNo562rfFirbxBDHRJg7RbYGBdSDsBp+UyZQqc3aOX39Mi0ga4gPT8T0/9w8lMTaDC/RTaJO+RQ==",
+		"vite@8.4.5": {
+			"integrity": "sha512-D1pBGmAqvuYEVw9z3VK+O6fJfBwr5/C8DFo7oTls79y0gf3lLyXI1zGn8T1mQMenZtdcSPtsB6ag0VsX3sLAhA==",
 			"engines": {"node": "^20.19.0 || >=22.12.0"},
 			"hasBin": true,
 			"peerDependencies": {
@@ -3123,7 +3123,7 @@ snapshots:
 		"@typescript/typescript6@6.0.2": "2026-07-06T18:06:47.459Z",
 		"mermaid@13.0.0": "2026-12-16T20:52:04.687Z",
 		"typescript@7.1.2": "2026-12-17T21:07:07.951Z",
-		"vite@8.4.4": "2026-12-15T11:32:38.322Z",
+		"vite@8.4.5": "2026-12-21T08:26:27.367Z",
 		"vitepress@1.6.4": "2025-08-05T13:40:31.197Z",
 		"vue@3.5.48": "2026-12-18T06:47:08.562Z",
 	},
