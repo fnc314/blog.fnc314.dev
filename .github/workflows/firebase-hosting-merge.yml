@@ -11,7 +11,23 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: pnpm vitepress build
+      - env:
+          MISE_MINIMUM_RELEASE_AGE: "0s"
+          MISE_OS: "linux"
+        name: Install Mise
+        uses: jdx/mise-action@v5.2.2
+        with:
+          add_shims_to_path: true
+          cache: false
+          env: true
+          experimental: true
+          export_path: true
+          install: true
+          minimum_release_age: "0s"
+      - name: PNPM Install
+        run: pnpm install --frozen-lockfile
+      - name: Build
+        run: pnpm vitepress build
       - uses: FirebaseExtended/action-hosting-deploy@v0
         with:
           repoToken: ${{ secrets.GITHUB_TOKEN }}
